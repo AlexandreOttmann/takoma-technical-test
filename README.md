@@ -1,6 +1,6 @@
 # Skillex Online Education - Frontend Replica
 
-A pixel-perfect replica of the [Skillex Webflow template](https://skillex.webflow.io/) built with modern web technologies.
+A replica of the [Skillex Webflow template](https://skillex.webflow.io/) built with modern web technologies. The idea was to replicate the design and functionality of the original template as closely as possible under **2 hours**.
 
 ![Skillex Preview](https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=400&fit=crop)
 
